@@ -1,0 +1,17 @@
+Put the website photos in THIS folder, using these exact file names:
+
+  logo.png        -> the Alpha Projects logo (green "A")
+  hero.jpg        -> big hero background photo (optional)
+  before-1.jpg    -> "Before" photo, project 1
+  after-1.jpg     -> "After" photo, project 1
+  before-2.jpg    -> "Before" photo, project 2
+  after-2.jpg     -> "After" photo, project 2
+  og-image.jpg    -> link-share preview image, 1200 x 630 px
+
+After adding logo.png, open  lib/site.config.ts  and change:
+    logoSrc: ''
+to:
+    logoSrc: '/images/logo.png'
+
+If a photo is missing the site still works - it just shows a placeholder.
+You can delete this text file once you've added the photos.
